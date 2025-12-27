@@ -1,0 +1,132 @@
+.app-load {
+  .app__soft {
+    top: 40px;
+    left: 40px;
+  }
+}
+
+.app-load-wrapper {
+
+}
+
+.app-load-footer {
+  position: absolute;
+  bottom: 40px;
+  left: 40px;
+  right: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  a {
+    color: white;
+    text-decoration: none;
+
+    &:first-child {
+      font-size: 20px;
+    }
+
+    &:last-child {
+      font-size: 16px;
+    }
+  }
+}
+
+.app-load-wrapper {
+  max-width: 690px;
+  margin-left: auto;
+  margin-right: auto;
+  position: absolute;
+  bottom: 150px;
+  right: 0;
+  left: 0;
+
+  &__percent {
+    font-family: "Press Start 2P", serif;
+    color: white;
+    text-align: center;
+  }
+
+  &__progress {
+    margin: 24px 0;
+  }
+
+  &__loader {
+    animation: spin 2s linear infinite;
+    width: 32px;
+    height: 32px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.app-load-wrapper-progress {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  &__chancel {
+    background-color: transparent;
+    padding: 0;
+    border: none;
+    margin-left: 15px;
+    transition: opacity var(--transition);
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+
+  &__bar {
+    width: 100%;
+    height: 28px;
+    background-color: aqua;
+
+    &::-webkit-progress-bar {
+    }
+
+    &::-webkit-progress-value {
+    }
+
+    &::-moz-progress-bar {
+    }
+  }
+}
+
+.mprogress-custom-parent {
+  width: 100%;
+  height: 28px;
+  border: 4px solid white;
+  border-radius: 40px;
+  padding: 3px;
+
+  .ui-mprogress {
+    position: relative;
+    height: 100%!important;
+    overflow: hidden;
+    border-radius: 50px;
+  }
+
+  .peg {
+    display: none;
+  }
+
+  .deter-bar {
+    height: 100%!important;
+    background-color: white;
+    border-radius: 50px;
+  }
+
+  .bar-bg {
+    background-color: transparent;
+  }
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

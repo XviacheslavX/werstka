@@ -1,0 +1,260 @@
+.app-servers {
+  height: 100%;
+  display: flex;
+  align-items: center;
+
+  .swiper-button-next {
+    right: 140px;
+  }
+
+  .swiper {
+    padding: 50px 0;
+  }
+
+  .swiper-slide {
+    width: 250px;
+  }
+
+  .swiper-button-prev {
+    left: 140px;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    opacity: 1;
+    transition: opacity var(--transition);
+
+    &.swiper-button-disabled {
+      opacity: 0;
+    }
+
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    &::after {
+      display: none;
+    }
+  }
+
+  .swiper-slide {
+    .app-server {
+      &:before {
+        opacity: 1;
+      }
+    }
+
+    &.swiper-slide-fully-visible {
+      .app-server {
+        &:before {
+          opacity: 0;
+        }
+      }
+    }
+  }
+
+  .swiper-pagination {
+    top: initial;
+    bottom: 0;
+  }
+}
+
+.app-server {
+  background: rgba(var(--color-white), .64);
+  backdrop-filter: blur(8px);
+  padding: 24px;
+  border-radius: 6px;
+  position: relative;
+  overflow: hidden;
+  margin-left: auto;
+  margin-right: auto;
+
+  &:before {
+    content: '';
+    inset: 0;
+    position: absolute;
+    background: rgba(255, 255, 255, .3);
+    backdrop-filter: blur(4px);
+    z-index: 50;
+    opacity: 0;
+    transition: opacity var(--transition);
+  }
+
+  &__status {
+    height: 30px;
+    min-width: 60px;
+    position: absolute;
+    left: 0;
+    top: 15px;
+    border-radius: 0 4px 4px 0;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+
+    svg {
+      margin-right: 4px;
+    }
+
+    span {
+      display: block;
+      line-height: 16px;
+      padding-top: 5px;
+    }
+
+    &--theme-green {
+      background: #49D692;
+    }
+
+    &--theme-red {
+      background: #DB4D4C;
+    }
+
+    &--theme-yellow {
+      background: #D3D548;
+    }
+  }
+
+  &__badge {
+    position: absolute;
+    height: 36px;
+    min-width: 80px;
+    top: 0;
+    right: 0;
+    border-radius: 0 0 0 4px;
+    background: #3645FF;
+    font-size: 20px;
+    font-family: "Press Start 2P", serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+  }
+
+  &__title {
+    font-size: 26px;
+    margin-top: 14px;
+    display: block;
+    text-align: center;
+    font-weight: 500;
+    color: #000;
+    text-decoration: none;
+
+    &:hover {
+      color: #000;
+    }
+  }
+
+  &__ip {
+    font-size: 12px;
+    text-align: center;
+    display: block;
+    opacity: 0.8;
+  }
+
+  &__picture {
+    border-radius: 6px;
+  }
+}
+
+.app-servers-profile {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 50;
+  width: 100px;
+  background: rgba(0, 0, 0, 0.32);
+  backdrop-filter: blur(8px);
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: white;
+  align-items: center;
+
+  &__players {
+    display: grid;
+    gap: 15px;
+  }
+
+  &__player {
+    border: 2px solid #6B36FF;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+}
+
+.app-servers-profile-main {
+  &__picture {
+    width: 52px;
+    border-radius: 50%;
+  }
+
+  &__title {
+    text-align: center;
+    font-weight: 500;
+    margin-top: 8px;
+    font-size: 14px;
+  }
+}
+
+.app-servers-profile {
+  &__actions {
+    display: grid;
+    gap: 20px;
+  }
+
+  &__action {
+    width: 40px;
+    height: 40px;
+    border-radius: 4px;
+    border: none;
+    transition: var(--transition);
+
+    &:hover {
+      opacity: 0.6;
+    }
+
+    &--theme-primary {
+      background-color: #6B36FF;
+    }
+
+    &--theme-red {
+      background-color: #DB4D4C;
+    }
+  }
+}
+
+.app-servers-search {
+  width: 265px;
+  height: 40px;
+  border-radius: 200px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, .2);
+  z-index: 400;
+  position: relative;
+
+  &__input {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(var(--color-white), 0.8);
+    border: none;
+    padding-left: 70px;
+    outline: none;
+  }
+
+  &__button {
+    position: absolute;
+    width: 60px;
+    height: 100%;
+    border: none;
+    background-color: rgb(var(--color-primary));
+  }
+}

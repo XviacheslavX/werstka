@@ -1,0 +1,207 @@
+.app-account {
+  min-height: 100vh;
+  display: flex;
+
+  &__left {
+    flex: 0 0 330px;
+    max-width: 330px;
+    padding: 40px;
+    background: rgba(0, 0, 0, 0.32);
+    backdrop-filter: blur(8px);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  &__right {
+    display: flex;
+    gap: 32px;
+    flex-direction: column;
+    flex-grow: 1;
+  }
+
+  &__content {
+    padding: 24px;
+    background: rgba(255, 255, 255, 0.80);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    font-size: 18px;
+    flex-grow: 1;
+    overflow: hidden;
+    width: 100%;
+    max-height: 540px;
+  }
+
+  &__nick {
+    height: 68px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 24px;
+    padding-right: 24px;
+    background: rgba(255, 255, 255, 0.80);
+    backdrop-filter: blur(8px);
+    font-size: 24px;
+    font-weight: 500;
+    border-radius: 50px;
+  }
+
+  &__text {
+    overflow: auto;
+    height: 100%;
+    width: 100%;
+
+    p, li {
+      color: black;
+      opacity: 0.80;
+      font-size: 16px;
+      line-height: 22px;
+    }
+
+    li {
+      &:not(:last-child) {
+        margin-bottom: 10px;
+      }
+    }
+
+    &::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    &::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background: rgba(0, 0, 0, .23);
+    }
+  }
+
+  &__right {
+    padding: 40px;
+  }
+}
+
+.app-account-back {
+  display: flex;
+  align-items: center;
+
+  &__picture {
+    padding-left: 8px;
+    padding-right: 8px;
+
+    img {
+      border-radius: 50%;
+      overflow: hidden;
+    }
+  }
+
+  &__title {
+    color: white;
+    font-size: 14px;
+  }
+}
+
+
+.app-account-settings {
+  &__col {
+    &:not(:last-child) {
+      margin-bottom: 24px;
+    }
+  }
+
+  &__title {
+    font-size: 24px;
+    margin-bottom: 14px;
+    line-height: 26px;
+  }
+
+  .form-checkbox {
+    justify-content: flex-start;
+
+    &:not(:last-child) {
+      margin-bottom: 14px;
+    }
+
+    &__label {
+      padding-left: 28px;
+
+      &:before {
+        width: 20px;
+        height: 20px;
+        transform: none;
+        top: 5px;
+      }
+    }
+  }
+
+  .form-checkbox-label {
+    color: black;
+
+    &__title {
+      font-size: 16px;
+      opacity: 0.80;
+      font-weight: 500;
+      display: block;
+    }
+
+    &__text {
+      font-size: 14px;
+      opacity: 0.8;
+    }
+  }
+}
+
+.noUi-connects {
+  background-image: linear-gradient(90deg, #6B36FF, #402099);
+  border-radius: 40px;
+}
+
+.noUi-target {
+  box-shadow: none;
+  border: none;
+  margin: 0 14px 35px 14px;
+  background: transparent;
+}
+
+.noUi-horizontal .noUi-handle {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: none;
+  background: #6B36FF;
+  box-shadow: 0 0 6px 0 rgba(255, 255, 255, .24);
+  top: -3px;
+  right: -10px;
+  cursor: pointer;
+
+  &::before,
+  &::after {
+    display: none;
+  }
+}
+
+.noUi-value {
+  font-size: 12px !important;
+  color: black;
+}
+
+.noUi-pips-horizontal {
+  padding: 2px 0 0;
+}
+
+.noUi-marker-horizontal.noUi-marker-sub {
+  height: 9px;
+  width: 1px;
+  background: rgb(var(--color-primary));
+}
+
+.noUi-marker-horizontal.noUi-marker {
+  height: 5px;
+  width: 1px;
+  background: rgb(var(--color-primary));
+}
+
+.noUi-value-horizontal {
+  top: -1px;
+}

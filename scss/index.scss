@@ -1,0 +1,153 @@
+:root {
+  --border-radius-md: 8px;
+
+  --transition: 0.3s ease-in-out;
+
+  --color-primary: 107, 54, 255;
+  --color-white: 255, 255, 255;
+  --color-accent: 148, 148, 148;
+
+  --swiper-pagination-bullet-width: 12px;
+  --swiper-pagination-bullet-size: 12px;
+  --swiper-pagination-bullet-inactive-opacity: 1;
+  --swiper-pagination-bottom: 22px;
+  --swiper-pagination-bullet-inactive-color: transparent;
+  --swiper-pagination-color: transparent;
+}
+
+@font-face {
+  font-family: 'Fixel Text';
+  src: local('Fixel Text Medium'), local('FixelText-Medium'),
+  url('../fonts/FixelText-Medium.woff2') format('woff2'),
+  url('../fonts/FixelText-Medium.woff') format('woff'),
+  url('../fonts/FixelText-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Fixel Text';
+  src: local('Fixel Text Regular'), local('FixelText-Regular'),
+  url('../fonts/FixelText-Regular.woff2') format('woff2'),
+  url('../fonts/FixelText-Regular.woff') format('woff'),
+  url('../fonts/FixelText-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+
+  font-family: 'Fixel Text';
+
+  font-weight: normal;
+}
+
+.app {
+  margin: auto;
+  flex-grow: 1;
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: rgba(var(--color-primary), 0.24);
+    backdrop-filter: blur(8px);
+  }
+
+  &__picture {
+    flex: 0 0 460px;
+    max-width: 460px;
+    border-radius: var(--border-radius-md);
+    overflow: hidden;
+    position: relative;
+    z-index: 50;
+    box-shadow: 0 0 20px 1px rgba(var(--color-white), .2);
+  }
+
+  &__content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 50;
+  }
+
+  &__soft {
+    position: absolute;
+    bottom: 40px;
+    right: 40px;
+    z-index: 100;
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    gap: 20px;
+    position: absolute;
+    top: 40px;
+    right: 40px;
+    z-index: 100;
+  }
+
+  &__wrapper {
+    position: relative;
+    z-index: 50;
+    min-height: 100vh;
+  }
+
+  &--bg-type-1 {
+    background: url("../images/app-bgs/type-1.jpg") no-repeat center/cover;
+  }
+
+  &--bg-type-2 {
+    background: url("../images/app-bgs/type-2.jpg") no-repeat center/cover;
+  }
+
+  &--bg-type-3 {
+    background: url("../images/app-bgs/type-3.jpg") no-repeat top center/cover;
+
+    &::before {
+      backdrop-filter: none;
+      background-color: rgba(0, 0, 0, .24);
+    }
+  }
+}
+
+.app-actions {
+  &__button {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    transition: opacity var(--transition);
+
+    &:hover {
+      opacity: 0.5;
+    }
+
+    &::after {
+      display: none;
+    }
+  }
+}
+
+@import "./components/input-group";
+@import "./components/button";
+@import "./components/dropdown";
+@import "./components/checkbox";
+@import "./components/swiper";
+
+@import "./pages/registration";
+@import "./pages/servers";
+@import "./pages/load";
+@import "./pages/account";

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="css/progress.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app app--bg-type-3 app-load">
+    <div class="app__actions app-actions">
+        <div class="app-actions__item">
+            <button type="button" class="app-actions__button">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7.08196 19.4606C6.73772 18.9959 6 19.2394 6 19.8177V20.7809C6 20.9232 6.04572 21.0617 6.13042 21.1761C11.0406 27.8048 20.9594 27.8048 25.8696 21.1761C25.9543 21.0617 26 20.9232 26 20.7809V19.8177C26 19.2394 25.2623 18.9959 24.918 19.4606C20.4813 25.4503 11.5187 25.4503 7.08196 19.4606Z"
+                          fill="white"/>
+                    <rect x="1" y="1" width="30" height="30" rx="15" stroke="white" stroke-width="2"/>
+                    <clipPath id="clip0_1_147">
+                        <rect width="32" height="32" rx="16" fill="white"/>
+                    </clipPath>
+                </svg>
+            </button>
+        </div>
+        <div class="app-actions__item">
+            <button type="button" class="app-actions__button">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="1" y="1" width="30" height="30" rx="15" stroke="white" stroke-width="2"/>
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                          d="M18.1154 16.0019L21.548 12.5693C21.8328 12.2995 21.9977 11.9248 21.9977 11.5051C21.9972 11.2083 21.909 10.9183 21.744 10.6716C21.5791 10.4249 21.3448 10.2325 21.0708 10.1187C20.7967 10.0049 20.495 9.9748 20.2039 10.0321C19.9127 10.0894 19.645 10.2316 19.4345 10.4408L16.0019 13.8884L12.5693 10.4408C12.2871 10.1586 11.9042 10 11.5051 10C11.1059 10 10.7231 10.1586 10.4408 10.4408C10.1586 10.7231 10 11.1059 10 11.5051C10 11.9042 10.1586 12.2871 10.4408 12.5693L13.8884 16.0019L10.4558 19.4345C10.171 19.7043 10.0061 20.079 10.0061 20.4987C10.0066 20.7955 10.0948 21.0855 10.2598 21.3322C10.4247 21.5789 10.659 21.7713 10.9331 21.8851C11.2071 21.9989 11.5088 22.029 11.7999 21.9717C12.0911 21.9144 12.3588 21.7722 12.5693 21.563L16.0019 18.1154L19.4345 21.548C19.7043 21.8328 20.079 21.9977 20.4987 21.9977C20.7955 21.9972 21.0855 21.909 21.3322 21.744C21.5789 21.5791 21.7713 21.3448 21.8851 21.0708C21.9989 20.7967 22.029 20.495 21.9717 20.2039C21.9144 19.9127 21.7722 19.645 21.563 19.4345L18.1154 16.0019Z"
+                          fill="white"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <div class="app__wrapper">
+        <div class="app-load-wrapper">
+            <div class="app-load-wrapper__loader">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="5" y="27" width="6" height="5" fill="white"/>
+                    <rect x="5" y="5" width="6" height="6" fill="white"/>
+                    <rect x="27" y="5" width="5" height="6" fill="white"/>
+                    <rect y="11" width="5" height="16" fill="white"/>
+                    <rect x="27" width="5" height="16" transform="rotate(90 27 0)" fill="white"/>
+                </svg>
+            </div>
+
+            <div class="app-load-wrapper__progress app-load-wrapper-progress">
+                <div id="js-progress-bar"></div>
+
+                <button type="button" class="app-load-wrapper-progress__chancel">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="1" y="1" width="26" height="26" rx="13" stroke="#DB4D4C" stroke-width="2"/>
+                        <path d="M9.05033 9.05025C6.31807 11.7825 6.31807 16.2175 9.05033 18.9497C11.7826 21.682 16.2176 21.682 18.9498 18.9497C21.6821 16.2175 21.6821 11.7825 18.9498 9.05025C16.2176 6.31799 11.7826 6.31799 9.05033 9.05025ZM16.475 11.5251C16.7483 11.7985 16.7483 12.2417 16.475 12.5151L14.99 14L16.475 15.4849C16.7483 15.7583 16.7483 16.2015 16.475 16.4749C16.2016 16.7482 15.7584 16.7482 15.485 16.4749L14.0001 14.9899L12.5152 16.4749C12.2418 16.7482 11.7986 16.7482 11.5252 16.4749C11.2518 16.2015 11.2518 15.7583 11.5252 15.4849L13.0101 14L11.5252 12.5151C11.2518 12.2417 11.2518 11.7985 11.5252 11.5251C11.7986 11.2518 12.2418 11.2518 12.5152 11.5251L14.0001 13.0101L15.485 11.5251C15.7584 11.2518 16.2016 11.2518 16.475 11.5251Z" fill="#DB4D4C"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="app-load-wrapper__percent">44%</div>
+        </div>
+
+        <div class="app-load-footer">
+            <a href="">Завантаження ігрового клієнта</a>
+            <a href="">Check assetindex 1.12.2</a>
+        </div>
+    </div>
+
+    <img src="images/soft-light.png" alt="" class="app__soft">
+</div>
+
+<script src="js/progress.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>
